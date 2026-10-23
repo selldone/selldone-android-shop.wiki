@@ -6,7 +6,7 @@
 
 You only need to set a name, title, icon and splash screen design, then build the app. The Selldone server-side app builder builds the application and signs it with your sign keys. The app is then ready for release in app stores.
 
-![Application Builder](https://selldone.com/app/img/app-builder-build-sign.5bc9a1ac.svg)
+![Apps built with the Selldone App Builder](https://raw.githubusercontent.com/selldone/selldone-android-shop/master/readme/android-app-screenshots.png)
 
 ## What the App Builder fills in
 
